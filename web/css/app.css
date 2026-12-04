@@ -1,0 +1,26 @@
+/* Small additions on top of Tailwind (see tailwind.config.js for the design tokens). */
+html { scroll-behavior: smooth; }
+body { min-height: 100vh; }
+.lk-i { flex: none; }
+.tabular { font-variant-numeric: tabular-nums; }
+::selection { background: #000; color: #fff; }
+button, a, input, select, label { -webkit-tap-highlight-color: transparent; }
+:focus-visible { outline: 2px solid #000; outline-offset: 2px; }
+.skeleton { background: linear-gradient(90deg, #F1EDEC 25%, #EBE7E6 50%, #F1EDEC 75%); background-size: 200% 100%; animation: sk 1.2s infinite; border-radius: 8px; }
+@keyframes sk { to { background-position: -200% 0; } }
+@keyframes fadeup { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: none; } }
+.fade-in { animation: fadeup 220ms cubic-bezier(0.2, 0, 0, 1); }
+@media (prefers-reduced-motion: reduce) { .fade-in, .skeleton { animation: none; } html { scroll-behavior: auto; } }
+
+/* Family Mode: larger reading text for older users */
+.big-text .reading { font-size: 18px !important; line-height: 30px !important; }
+.big-text .reading-sm { font-size: 16px !important; line-height: 26px !important; }
+
+/* Right-to-left languages (Arabic) */
+[dir="rtl"] #sidebar { border-right: 0; border-left: 1px solid #C4C7C7; }
+[dir="rtl"] .text-right { text-align: left; }
+
+@media print {
+  #sidebar, #mobilebar, #toast, .no-print { display: none !important; }
+  body { background: #fff; }
+}

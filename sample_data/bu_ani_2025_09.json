@@ -1,0 +1,78 @@
+{
+  "report_date": "2025-09-18",
+  "lab_name": "Klinik Sehat Contoh",
+  "parameters": [
+    {
+      "name": "Hemoglobin",
+      "value": 12.5,
+      "unit": "g/dL",
+      "ref_low": 12.0,
+      "ref_high": 15.5,
+      "confidence": 0.98
+    },
+    {
+      "name": "Leukosit",
+      "value": 6.8,
+      "unit": "10^3/uL",
+      "ref_low": 4.0,
+      "ref_high": 11.0,
+      "confidence": 0.98
+    },
+    {
+      "name": "Glukosa Puasa",
+      "value": 106,
+      "unit": "mg/dL",
+      "ref_low": 70,
+      "ref_high": 100,
+      "confidence": 0.98
+    },
+    {
+      "name": "Kolesterol Total",
+      "value": 226,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 200,
+      "confidence": 0.98
+    },
+    {
+      "name": "LDL",
+      "value": 138,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 100,
+      "confidence": 0.98
+    },
+    {
+      "name": "HDL",
+      "value": 47,
+      "unit": "mg/dL",
+      "ref_low": 40,
+      "ref_high": null,
+      "confidence": 0.98
+    },
+    {
+      "name": "Trigliserida",
+      "value": 162,
+      "unit": "mg/dL",
+      "ref_low": null,
+      "ref_high": 150,
+      "confidence": 0.98
+    },
+    {
+      "name": "SGPT",
+      "value": 31,
+      "unit": "U/L",
+      "ref_low": null,
+      "ref_high": 41,
+      "confidence": 0.98
+    },
+    {
+      "name": "Kreatinin",
+      "value": 0.9,
+      "unit": "mg/dL",
+      "ref_low": 0.5,
+      "ref_high": 1.1,
+      "confidence": 0.98
+    }
+  ]
+}
