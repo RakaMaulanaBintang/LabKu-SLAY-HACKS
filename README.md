@@ -89,6 +89,3 @@ Translations were written for this project and should be reviewed by native spea
 - The uploaded image **is** sent to the AI provider (Google or Anthropic) so it can be read. LabKu stores nothing, but users may crop out names/IDs first.
 - Fallback reference ranges and the 20% attention threshold are demo heuristics; ranges printed on the report always win. Needs clinician review.
 - No rate limiting or authentication: put it behind one before any public, real-data use. Not validated by medical professionals; not a medical device.
-
-## License
-MIT
